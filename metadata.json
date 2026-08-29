@@ -1,0 +1,6 @@
+{
+  "name": "El o Ella Estetica Unidex",
+  "description": "Complete digital operating system for El o Ella Estetica Unidex in Richmond, VA featuring online booking, CRM, AI receptionist, Stripe payments, bilingual support, and comprehensive admin platform.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
